@@ -1,0 +1,374 @@
+{
+  "additional_samples": 249,
+  "member2_samples": 149,
+  "models": {
+    "custom_cnn": {
+      "additional_accuracy_before": 0.9477911646586346,
+      "additional_errors_before": [
+        {
+          "true": 2,
+          "predicted": 3
+        },
+        {
+          "true": 4,
+          "predicted": 0
+        },
+        {
+          "true": 4,
+          "predicted": 0
+        },
+        {
+          "true": 4,
+          "predicted": 1
+        },
+        {
+          "true": 5,
+          "predicted": 2
+        },
+        {
+          "true": 5,
+          "predicted": 0
+        },
+        {
+          "true": 5,
+          "predicted": 7
+        },
+        {
+          "true": 5,
+          "predicted": 0
+        },
+        {
+          "true": 5,
+          "predicted": 7
+        },
+        {
+          "true": 5,
+          "predicted": 0
+        },
+        {
+          "true": 5,
+          "predicted": 7
+        },
+        {
+          "true": 5,
+          "predicted": 7
+        },
+        {
+          "true": 9,
+          "predicted": 0
+        }
+      ],
+      "member2_accuracy_before": 0.912751677852349,
+      "member2_errors_before": [
+        {
+          "true": 2,
+          "predicted": 3
+        },
+        {
+          "true": 4,
+          "predicted": 0
+        },
+        {
+          "true": 4,
+          "predicted": 0
+        },
+        {
+          "true": 4,
+          "predicted": 1
+        },
+        {
+          "true": 5,
+          "predicted": 2
+        },
+        {
+          "true": 5,
+          "predicted": 0
+        },
+        {
+          "true": 5,
+          "predicted": 7
+        },
+        {
+          "true": 5,
+          "predicted": 0
+        },
+        {
+          "true": 5,
+          "predicted": 7
+        },
+        {
+          "true": 5,
+          "predicted": 0
+        },
+        {
+          "true": 5,
+          "predicted": 7
+        },
+        {
+          "true": 5,
+          "predicted": 7
+        },
+        {
+          "true": 9,
+          "predicted": 0
+        }
+      ],
+      "test_accuracy_before": 0.9931,
+      "additional_accuracy_after": 1.0,
+      "additional_errors_after": [],
+      "member2_accuracy_after": 1.0,
+      "member2_errors_after": [],
+      "test_accuracy_after": 0.9921,
+      "finetune_epochs": 2,
+      "finetune_seconds": 183.80110549926758
+    },
+    "mobilenetv2_transfer": {
+      "additional_accuracy_before": 0.8835341365461847,
+      "additional_errors_before": [
+        {
+          "true": 1,
+          "predicted": 3
+        },
+        {
+          "true": 1,
+          "predicted": 0
+        },
+        {
+          "true": 2,
+          "predicted": 3
+        },
+        {
+          "true": 3,
+          "predicted": 9
+        },
+        {
+          "true": 4,
+          "predicted": 0
+        },
+        {
+          "true": 4,
+          "predicted": 0
+        },
+        {
+          "true": 4,
+          "predicted": 0
+        },
+        {
+          "true": 4,
+          "predicted": 3
+        },
+        {
+          "true": 4,
+          "predicted": 9
+        },
+        {
+          "true": 4,
+          "predicted": 3
+        },
+        {
+          "true": 5,
+          "predicted": 2
+        },
+        {
+          "true": 5,
+          "predicted": 2
+        },
+        {
+          "true": 5,
+          "predicted": 0
+        },
+        {
+          "true": 5,
+          "predicted": 0
+        },
+        {
+          "true": 5,
+          "predicted": 7
+        },
+        {
+          "true": 5,
+          "predicted": 0
+        },
+        {
+          "true": 5,
+          "predicted": 0
+        },
+        {
+          "true": 5,
+          "predicted": 8
+        },
+        {
+          "true": 5,
+          "predicted": 8
+        },
+        {
+          "true": 5,
+          "predicted": 4
+        },
+        {
+          "true": 6,
+          "predicted": 7
+        },
+        {
+          "true": 6,
+          "predicted": 3
+        },
+        {
+          "true": 7,
+          "predicted": 3
+        },
+        {
+          "true": 7,
+          "predicted": 0
+        },
+        {
+          "true": 8,
+          "predicted": 9
+        },
+        {
+          "true": 8,
+          "predicted": 9
+        },
+        {
+          "true": 8,
+          "predicted": 9
+        },
+        {
+          "true": 9,
+          "predicted": 0
+        },
+        {
+          "true": 9,
+          "predicted": 0
+        }
+      ],
+      "member2_accuracy_before": 0.8053691275167785,
+      "member2_errors_before": [
+        {
+          "true": 1,
+          "predicted": 3
+        },
+        {
+          "true": 1,
+          "predicted": 0
+        },
+        {
+          "true": 2,
+          "predicted": 3
+        },
+        {
+          "true": 3,
+          "predicted": 9
+        },
+        {
+          "true": 4,
+          "predicted": 0
+        },
+        {
+          "true": 4,
+          "predicted": 0
+        },
+        {
+          "true": 4,
+          "predicted": 0
+        },
+        {
+          "true": 4,
+          "predicted": 3
+        },
+        {
+          "true": 4,
+          "predicted": 9
+        },
+        {
+          "true": 4,
+          "predicted": 3
+        },
+        {
+          "true": 5,
+          "predicted": 2
+        },
+        {
+          "true": 5,
+          "predicted": 2
+        },
+        {
+          "true": 5,
+          "predicted": 0
+        },
+        {
+          "true": 5,
+          "predicted": 0
+        },
+        {
+          "true": 5,
+          "predicted": 7
+        },
+        {
+          "true": 5,
+          "predicted": 0
+        },
+        {
+          "true": 5,
+          "predicted": 0
+        },
+        {
+          "true": 5,
+          "predicted": 8
+        },
+        {
+          "true": 5,
+          "predicted": 8
+        },
+        {
+          "true": 5,
+          "predicted": 4
+        },
+        {
+          "true": 6,
+          "predicted": 7
+        },
+        {
+          "true": 6,
+          "predicted": 3
+        },
+        {
+          "true": 7,
+          "predicted": 3
+        },
+        {
+          "true": 7,
+          "predicted": 0
+        },
+        {
+          "true": 8,
+          "predicted": 9
+        },
+        {
+          "true": 8,
+          "predicted": 9
+        },
+        {
+          "true": 8,
+          "predicted": 9
+        },
+        {
+          "true": 9,
+          "predicted": 0
+        },
+        {
+          "true": 9,
+          "predicted": 0
+        }
+      ],
+      "test_accuracy_before": 0.9827,
+      "additional_accuracy_after": 1.0,
+      "additional_errors_after": [],
+      "member2_accuracy_after": 1.0,
+      "member2_errors_after": [],
+      "test_accuracy_after": 0.9812,
+      "finetune_epochs": 1,
+      "finetune_seconds": 176.30433869361877
+    }
+  }
+}

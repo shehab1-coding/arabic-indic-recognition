@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+data/raw/
+data/cache.npz
+models/*.pt
+additional_samples/*/*.png
+additional_samples/*.jpg
+examples/
+reports/figures/
+reports/*.pdf

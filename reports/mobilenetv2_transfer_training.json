@@ -1,0 +1,39 @@
+{
+  "model": "mobilenetv2_transfer",
+  "training_time_sec": 4043.6626958847046,
+  "model_size_bytes": 9191179,
+  "parameters": 2236682,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6686032115441781,
+      "train_acc": 0.8866851851851851,
+      "val_loss": 0.28418145926793414,
+      "val_acc": 0.937
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.5448053782604358,
+      "train_acc": 0.9322592592592592,
+      "val_loss": 0.2594372396469116,
+      "val_acc": 0.9461666666666667
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.4144555079848678,
+      "train_acc": 0.9736481481481482,
+      "val_loss": 0.08955224601427714,
+      "val_acc": 0.9863333333333333
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.34883664343092174,
+      "train_acc": 0.9911481481481481,
+      "val_loss": 0.08365963633855183,
+      "val_acc": 0.9883333333333333
+    }
+  ],
+  "input_size": 64,
+  "epochs": 4,
+  "pretrained": "MobileNetV2 ImageNet1K V1"
+}
