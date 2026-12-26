@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Arabic-Indic Digit Recognition</title><style>body{font-family:system-ui,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.6;color:#1a1a2e}h1{font-size:2rem}table{border-collapse:collapse}td,th{border:1px solid #ccc;padding:8px 14px}code{background:#f0f0f5;padding:2px 6px;border-radius:4px}pre{background:#f0f0f5;padding:14px;border-radius:8px;overflow:auto}.note{background:#fff8e1;padding:12px 16px;border-radius:8px}</style></head><body>
+<h1>Arabic-Indic Handwritten Number Recognition</h1>
+<p>A Computer Vision project that reads handwritten Arabic-Indic digits (٠١٢٣٤٥٦٧٨٩) from an image, separates the digits with OpenCV, recognizes each digit with a deep-learning model, and combines them into the complete number.</p>
+<h2>Results</h2>
+<p>Both models were evaluated on the same untouched test set of 10,000 images.</p>
+<table><tr><th>Metric</th><th>Custom CNN</th><th>MobileNetV2 Transfer</th></tr>
+<tr><td>Test accuracy</td><td><strong>99.32%</strong></td><td>98.35%</td></tr>
+<tr><td>Model size</td><td><strong>1.76 MB</strong></td><td>9.19 MB</td></tr>
+<tr><td>Inference time</td><td><strong>2.62 ms/digit</strong></td><td>10.86 ms/digit</td></tr></table>
+<h2>Try it locally</h2>
+<p class="note">The interactive Streamlit app runs locally — the trained model files are not hosted online, so there is no live upload demo on this page. Clone the repository and run:</p>
+<pre>pip install -r requirements.txt
+streamlit run app.py</pre>
+<p>Full details, training instructions and the comparison report are in the <a href="https://github.com/shehab1-coding/arabic-indic-recognition">GitHub repository</a>.</p>
+</body></html>

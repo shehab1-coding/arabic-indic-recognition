@@ -1,5 +1,7 @@
 # Arabic-Indic Handwritten Number Recognition
 
+**Project page:** https://shehab1-coding.github.io/arabic-indic-recognition/ (results and how to run the Streamlit app locally)
+
 A Computer Vision project that reads handwritten Arabic-Indic digits
 (٠١٢٣٤٥٦٧٨٩) from an image, separates the digits with OpenCV, recognizes
 each digit with a deep-learning model, and combines them into the complete
